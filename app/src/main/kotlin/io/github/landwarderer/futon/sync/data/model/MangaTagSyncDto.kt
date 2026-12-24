@@ -20,10 +20,11 @@ data class MangaTagSyncDto(
 		source = cursor.getString(cursor.getColumnIndexOrThrow("source")),
 	)
 
-	fun toContentValues() = buildContentValues(4) {
+	fun toContentValues() = buildContentValues(5) {
 		put("tag_id", id)
 		put("title", title)
 		put("key", key)
 		put("source", source)
+		put("pinned", false)
 	}
 }

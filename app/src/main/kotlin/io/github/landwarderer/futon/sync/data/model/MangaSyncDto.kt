@@ -39,7 +39,7 @@ data class MangaSyncDto(
 		source = cursor.getString(cursor.getColumnIndexOrThrow("source")),
 	)
 
-	fun toContentValues() = buildContentValues(12) {
+	fun toContentValues() = buildContentValues(13) {
 		put("manga_id", id)
 		put("title", title)
 		put("alt_title", altTitle)
@@ -52,5 +52,6 @@ data class MangaSyncDto(
 		put("state", state)
 		put("author", author)
 		put("source", source)
+		put("nsfw", false)
 	}
 }
